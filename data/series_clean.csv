@@ -1,0 +1,305 @@
+SeriesID,SeriesName,team1,team2,year,Result,Score,TotalMatches,Format
+West Indies in England Test Series-2020,The Wisden Trophy,England,West Indies,2020,England,2-1,3.0,Test
+Pakistan in England Test Series-2020,,England,Pakistan,2020,England,1-0,3.0,Test
+West Indies in New Zealand Test Series-2020,,New Zealand,West Indies,2020,New Zealand,2-0,2.0,Test
+Sri Lanka in South Africa Test Series-2020,,South Africa,Sri Lanka,2020,South Africa,2-0,2.0,Test
+Pakistan in New Zealand Test Series-2020,,New Zealand,Pakistan,2020,New Zealand,2-0,2.0,Test
+India in Australia Test Series-2020,Border-Gavaskar Trophy,Australia,India,2020,India,2-1,4.0,Test
+England in Sri Lanka Test Series-2020,,Sri Lanka,England,2020,England,2-0,2.0,Test
+South Africa in Pakistan Test Series-2020,,Pakistan,South Africa,2020,Pakistan,2-0,2.0,Test
+West Indies in Bangladesh Test Series-2020,,Bangladesh,West Indies,2020,West Indies,2-0,2.0,Test
+England in India Test Series-2020,Anthony de Mello Trophy,India,England,2020,India,3-1,4.0,Test
+in United Arab Emirates Test Series-2020,Afghanistan v Zimbabwe Test Series,Afghanistan,Zimbabwe,2020,drawn,1-1,2.0,Test
+Sri Lanka in West Indies Test Series-2020,,West Indies,Sri Lanka,2020,drawn,0-0,2.0,Test
+Bangladesh in Sri Lanka Test Series-2021,,Sri Lanka,Bangladesh,2021,Sri Lanka,1-0,2.0,Test
+Pakistan in Zimbabwe Test Series-2021,,Pakistan,Zimbabwe,2021,Pakistan,2-0,2.0,Test
+New Zealand in England Test Series-2021,,England,New Zealand,2021,New Zealand,1-0,2.0,Test
+South Africa in West Indies Test Series-2021,Sir Vivian Richards Trophy,South Africa,West Indies,2021,South Africa,2-0,2.0,Test
+in England Test Series-2021,India v New Zealand Test Match,England,New Zealand,2021,New Zealand,1-0,1.0,Test
+Bangladesh in Zimbabwe Test Match-2021,,Zimbabwe,Bangladesh,2021,Bangladesh,1-0,1.0,Test
+Pakistan in West Indies Test Series-2021,,West Indies,Pakistan,2021,drawn,1-1,2.0,Test
+West Indies in Sri Lanka Test Series-2021,,Sri Lanka,West Indies,2021,Sri Lanka,2-0,2.0,Test
+New Zealand in India Test Series-2021,,India,New Zealand,2021,India,1-0,2.0,Test
+Pakistan in Bangladesh Test Series-2021,,Bangladesh,Pakistan,2021,Pakistan,2-0,2.0,Test
+Bangladesh in New Zealand Test Series-2021,,New Zealand,Bangladesh,2021,drawn,1-1,2.0,Test
+India in South Africa Test Series-2021,Freedom Trophy,South Africa,India,2021,South Africa,2-1,3.0,Test
+England in Australia Test Series-2021,The Ashes,Australia,England,2021,Australia,4-0,5.0,Test
+South Africa in New Zealand Test Series-2021,,New Zealand,South Africa,2021,drawn,1-1,2.0,Test
+Sri Lanka in India Test Series-2021,,India,Sri Lanka,2021,India,2-0,2.0,Test
+Australia in Pakistan Test Series-2021,Benaud-Qadir Trophy,Australia,Pakistan,2021,Australia,1-0,3.0,Test
+England in West Indies Test Series-2021,Botham-Richards Trophy,West Indies,England,2021,West Indies,1-0,3.0,Test
+Bangladesh in South Africa Test Series-2021,,South Africa,Bangladesh,2021,South Africa,2-0,2.0,Test
+Sri Lanka in Bangladesh Test Series-2022,,Bangladesh,Sri Lanka,2022,Sri Lanka,1-0,2.0,Test
+Bangladesh in West Indies Test Series-2022,,West Indies,Bangladesh,2022,West Indies,2-0,2.0,Test
+New Zealand in England Test Series-2022,,England,New Zealand,2022,England,3-0,3.0,Test
+India in England Test Series-2021,Pataudi Trophy,India,England,2021,drawn,2-2,5.0,Test
+Australia in Sri Lanka Test Series-2022,Warne-Muralitharan Trophy,Sri Lanka,Australia,2022,drawn,1-1,2.0,Test
+Pakistan in Sri Lanka Test Series-2022,,Sri Lanka,Pakistan,2022,drawn,1-1,2.0,Test
+South Africa in England Test Series-2022,Basil D'Oliveira Trophy,England,South Africa,2022,England,2-1,3.0,Test
+The Frank Worrell Trophy [West Indies in Australia]-2022,,Australia,West Indies,2022,Australia,2-0,2.0,Test
+England in Pakistan Test Series-2022,,England,Pakistan,2022,England,3-0,3.0,Test
+India in Bangladesh Test Series-2022,,India,Bangladesh,2022,India,2-0,2.0,Test
+New Zealand in Pakistan Test Series-2022,,Pakistan,New Zealand,2022,drawn,0-0,2.0,Test
+South Africa in Australia Test Series-2022,,Australia,South Africa,2022,Australia,2-0,3.0,Test
+West Indies in Zimbabwe Test Series-2022,,West Indies,Zimbabwe,2022,West Indies,1-0,2.0,Test
+England in New Zealand Test Series-2022,,New Zealand,England,2022,drawn,1-1,2.0,Test
+West Indies in South Africa Test Series-2022,Sir Vivian Richards Trophy,South Africa,West Indies,2022,South Africa,2-0,2.0,Test
+Australia in India Test Series-2022,Border-Gavaskar Trophy,India,Australia,2022,India,2-1,4.0,Test
+Sri Lanka in New Zealand Test Series-2022,,New Zealand,Sri Lanka,2022,New Zealand,2-0,2.0,Test
+Ireland in Bangladesh Test Match-2022,,Bangladesh,Ireland,2022,Bangladesh,1-0,1.0,Test
+Ireland in Sri Lanka Test Series-2023,,Sri Lanka,Ireland,2023,Sri Lanka,2-0,2.0,Test
+Ireland in England Test Match-2023,,England,Ireland,2023,England,1-0,1.0,Test
+Afghanistan in Bangladesh Test Match-2023,,Bangladesh,Afghanistan,2023,Bangladesh,1-0,1.0,Test
+India in West Indies Test Series-2023,,West Indies,India,2023,India,1-0,2.0,Test
+Pakistan in Sri Lanka Test Series-2023,,Sri Lanka,Pakistan,2023,Pakistan,2-0,2.0,Test
+Australia in England Test Series-2023,The Ashes,England,Australia,2023,drawn,2-2,5.0,Test
+New Zealand in Bangladesh Test Series-2023,,Bangladesh,New Zealand,2023,drawn,1-1,2.0,Test
+India in South Africa Test Series-2023,Freedom Trophy,India,South Africa,2023,drawn,1-1,2.0,Test
+Pakistan in Australia Test Series-2023,Benaud-Qadir Trophy,Australia,Pakistan,2023,Australia,3-0,3.0,Test
+West Indies in Australia Test Series-2023,The Frank Worrell Trophy,Australia,West Indies,2023,drawn,1-1,2.0,Test
+Afghanistan in Sri Lanka Test Match-2023,,Sri Lanka,Afghanistan,2023,Sri Lanka,1-0,1.0,Test
+South Africa in New Zealand Test Series-2023,Tangiwai Shield,New Zealand,South Africa,2023,New Zealand,2-0,2.0,Test
+in United Arab Emirates Test Series-2023,Afghanistan v Ireland Test Match,UAE,Ireland,2023,Ireland,1-0,1.0,Test
+England in India Test Series-2023,Anthony de Mello Trophy,India,England,2023,India,4-1,5.0,Test
+Australia in New Zealand Test Series-2023,,New Zealand,Australia,2023,Australia,2-0,2.0,Test
+Sri Lanka in Bangladesh Test Series-2023,,Bangladesh,Sri Lanka,2023,Sri Lanka,2-0,2.0,Test
+Zimbabwe in Ireland Test Match-2024,,Ireland,Zimbabwe,2024,Ireland,1-0,1.0,Test
+West Indies in England Test Series-2024,Botham-Richards Trophy,England,West Indies,2024,England,3-0,3.0,Test
+South Africa in West Indies Test Series-2024,Sir Vivian Richards Trophy,South Africa,West Indies,2024,South Africa,1-0,2.0,Test
+Bangladesh in Pakistan Test Series-2024,,Bangladesh,Pakistan,2024,Bangladesh,2-0,2.0,Test
+Sri Lanka in England Test Series-2024,,England,Sri Lanka,2024,England,2-1,3.0,Test
+New Zealand in Sri Lanka Test Series-2024,,Sri Lanka,New Zealand,2024,Sri Lanka,2-0,2.0,Test
+Bangladesh in India Test Series-2024,,India,Bangladesh,2024,India,2-0,2.0,Test
+England in Pakistan Test Series-2024,,Pakistan,England,2024,Pakistan,2-1,3.0,Test
+South Africa in Bangladesh Test Series-2024,,Bangladesh,South Africa,2024,South Africa,2-0,2.0,Test
+New Zealand in India Test Series-2024,,India,New Zealand,2024,New Zealand,3-0,3.0,Test
+Bangladesh in West Indies Test Series-2024,,West Indies,Bangladesh,2024,drawn,1-1,2.0,Test
+Sri Lanka in South Africa Test Series-2024,,South Africa,Sri Lanka,2024,South Africa,2-0,2.0,Test
+England in New Zealand Test Series-2024,Crowe-Thorpe Trophy,New Zealand,England,2024,England,2-1,3.0,Test
+India in Australia Test Series-2024,Border-Gavaskar Trophy,Australia,India,2024,Australia,3-1,5.0,Test
+Pakistan in South Africa Test Series-2024,,South Africa,Pakistan,2024,South Africa,2-0,2.0,Test
+Afghanistan in Zimbabwe Test Series-2024,,Zimbabwe,Afghanistan,2024,Afghanistan,1-0,2.0,Test
+West Indies in Pakistan Test Series-2024,,Pakistan,West Indies,2024,drawn,1-1,2.0,Test
+Australia in Sri Lanka Test Series-2024,Warne-Muralitharan Trophy,Sri Lanka,Australia,2024,Australia,2-0,2.0,Test
+Ireland in Zimbabwe Test Match-2024,,Zimbabwe,Ireland,2024,Ireland,1-0,1.0,Test
+Zimbabwe in Bangladesh Test Series-2025,,Bangladesh,Zimbabwe,2025,drawn,1-1,2.0,Test
+Zimbabwe in England Test Match-2025,,England,Zimbabwe,2025,England,1-0,1.0,Test
+Bangladesh in Sri Lanka Test Series-2025,,Sri Lanka,Bangladesh,2025,Sri Lanka,1-0,2.0,Test
+South Africa in Zimbabwe Test Series-2025,,Zimbabwe,South Africa,2025,South Africa,2-0,2.0,Test
+Australia in West Indies Test Series-2025,The Frank Worrell Trophy,West Indies,Africa,2025,Africa,3-0,3.0,Test
+India in England Test Series-2025,Anderson-Tendulkar Trophy,England,India,2025,drawn,2-2,5.0,Test
+New Zealand in Zimbabwe Test Series-2025,,Zimbabwe,New Zealand,2025,New Zealand,2-0,2.0,Test
+Ireland in England ODI Series-2020,,England,Ireland,2020,England,2-1,3.0,ODI
+Australia in England ODI Series-2020,,England,Australia,2020,Australia,2-1,3.0,ODI
+Zimbabwe in Pakistan ODI Series-2020,,Pakistan,Zimbabwe,2020,Pakistan,2-1,3.0,ODI
+India in Australia ODI Series-2020,,Australia,India,2020,Australia,2-1,3.0,ODI
+Ireland in United Arab Emirates ODI Series-2020,,United Arab Emirates,Ireland,2020,drawn,1-1,4.0,ODI
+West Indies in Bangladesh ODI Series-2020,,Bangladesh,West Indies,2020,Bangladesh,3-0,3.0,ODI
+in United Arab Emirates ODI Series-2020,Afghanistan v Ireland ODI Series,United Arab Emirates,Afghanistan,2020,Afghanistan,3-0,3.0,ODI
+Sri Lanka in West Indies ODI Series-2020,,West Indies,Sri Lanka,2020,West Indies,3-0,3.0,ODI
+Bangladesh in New Zealand ODI Series-2020,,New Zealand,Bangladesh,2020,New Zealand,3-0,3.0,ODI
+England in India ODI Series-2020,,India,England,2020,India,2-1,3.0,ODI
+Pakistan in South Africa ODI Series-2021,,South Africa,Pakistan,2021,Pakistan,2-1,3.0,ODI
+Scotland in Netherlands ODI Series-2021,,Netherlands,Scotland,2021,drawn,1-1,2.0,ODI
+Sri Lanka in Bangladesh ODI Series-2021,,Bangladesh,Sri Lanka,2021,Bangladesh,2-1,3.0,ODI
+Ireland in Netherlands ODI Series-2021,,Netherlands,Ireland,2021,Netherlands,2-1,3.0,ODI
+Sri Lanka in England ODI Series-2021,,England,Sri Lanka,2021,England,2-0,3.0,ODI
+Pakistan in England ODI Series-2021,,England,Pakistan,2021,England,3-0,3.0,ODI
+South Africa in Ireland ODI Series-2021,,Ireland,South Africa,2021,drawn,1-1,3.0,ODI
+Bangladesh in Zimbabwe ODI Series-2021,,Zimbabwe,Bangladesh,2021,Bangladesh,3-0,3.0,ODI
+India in Sri Lanka ODI Series-2021,,Sri Lanka,India,2021,India,2-1,3.0,ODI
+Australia in West Indies ODI Series-2021,,West Indies,Australia,2021,Austrailia,2-1,3.0,ODI
+South Africa in Sri Lanka ODI Series-2021,,Sri Lanka,South Africa,2021,Sri Lanka,2-1,3.0,ODI
+in Oman ODI Series-2021,Papua New Guinea v United States of America ODI Series,Oman,U.S.A.,2021,U.S.A.,2-0,2.0,ODI
+in Oman ODI Series-2021,Nepal v Papua New Guinea ODI Series,Oman,Nepal,2021,Nepal,2-0,2.0,ODI
+Zimbabwe in Ireland ODI Series-2021,,Ireland,Zimbabwe,2021,drawn,1-1,3.0,ODI
+Ireland in West Indies ODI Series-2021,,West Indies,Ireland,2021,Ireland,2-1,3.0,ODI
+Zimbabwe in Sri Lanka ODI Series-2021,,Sri Lanka,Zimbabwe,2021,Sri Lanka,2-1,3.0,ODI
+India in South Africa ODI Series-2021,,South Africa,India,2021,South Africa,3-0,3.0,ODI
+in Qatar ODI Series-2021,Afghanistan v Netherlands ODI Series,Qatar,Afghanistan,2021,Afghanistan,3-0,3.0,ODI
+West Indies in India ODI Series-2021,,India,West Indies,2021,India,3-0,3.0,ODI
+Afghanistan in Bangladesh ODI Series-2021,,Bangladesh,Afghanistan,2021,Bangladesh,2-1,3.0,ODI
+Bangladesh in South Africa ODI Series-2021,,South Africa,Bangladesh,2021,Bangladesh,2-1,3.0,ODI
+Papua New Guinea in Nepal ODI Series-2-0,,2021/22,Papua New Guinea,2-0,2,,,ODI
+Australia in Pakistan ODI Series-2021,,Pakistan,Australia,2021,Pakistan,2-1,3.0,ODI
+Netherlands in New Zealand ODI Series-2021,,New Zealand,Netherlands,2021,New Zealand,3-0,3.0,ODI
+West Indies in Netherlands ODI Series-2022,,Netherlands,West Indies,2022,West Indies,3-0,3.0,ODI
+Afghanistan in Zimbabwe ODI Series-2022,,Zimbabwe,Afghanistan,2022,Afghanistan,3-0,3.0,ODI
+West Indies in Pakistan ODI Series-2022,,Pakistan,West Indies,2022,Pakistan,3-0,3.0,ODI
+England in Netherlands ODI Series-2022,,Netherlands,England,2022,England,3-0,3.0,ODI
+Australia in Sri Lanka ODI Series-2022,,Sri Lanka,Australia,2022,Sri Lanka,3-2,5.0,ODI
+New Zealand in Ireland ODI Series-2022,,Ireland,New Zealand,2022,New Zealand,3-0,3.0,ODI
+Bangladesh in West Indies ODI Series-2022,,West Indies,Bangladesh,2022,Bangladesh,3-0,3.0,ODI
+India in England ODI Series-2022,,England,India,2022,India,2-1,3.0,ODI
+South Africa in England ODI Series-2022,,England,South Africa,2022,drawn,1-1,3.0,ODI
+India in West Indies ODI Series-2022,,West Indies,India,2022,India,3-0,3.0,ODI
+New Zealand in Scotland ODI Match-2022,,Scotland,New Zealand,2022,New Zealand,1-0,1.0,ODI
+Bangladesh in Zimbabwe ODI Series-2022,,Zimbabwe,Bangladesh,2022,Zimbabwe,2-1,3.0,ODI
+New Zealand in West Indies ODI Series-2022,,West Indies,New Zealand,2022,New Zealand,2-1,3.0,ODI
+Pakistan in Netherlands ODI Series-2022,,Netherlands,Pakistan,2022,Pakistan,3-0,3.0,ODI
+India in Zimbabwe ODI Series-2022,,Zimbabwe,India,2022,India,3-0,3.0,ODI
+Zimbabwe in Australia ODI Series-2022,,Australia,Zimbabwe,2022,Australia,2-1,3.0,ODI
+Chappell-Hadlee Trophy [New Zealand in Australia]-2022,,Australia,New Zealand,2022,Australia,3-0,3.0,ODI
+South Africa in India ODI Series-2022,,India,South Africa,2022,India,2-1,3.0,ODI
+United Arab Emirates in Nepal ODI Series-2022,,Nepal,United Arab Emirates,2022,Nepal,2-1,3.0,ODI
+England in Australia ODI Series-2022,,Australia,England,2022,Austrailia,3-0,3.0,ODI
+Afghanistan in Sri Lanka ODI Series-2022,,Sri Lanka,Afghanistan,2022,drawn,1-1,3.0,ODI
+India in New Zealand ODI Series-2022,,New Zealand,India,2022,New Zealand,1-0,3.0,ODI
+India in Bangladesh ODI Series-2022,,Bangladesh,India,2022,Bangladesh,2-1,3.0,ODI
+New Zealand in Pakistan ODI Series-2022,,Pakistan,New Zealand,2022,New Zealand,2-1,3.0,ODI
+Sri Lanka in India ODI Series-2022,,India,Sri Lanka,2022,India,3-0,3.0,ODI
+Ireland in Zimbabwe ODI Series-2022,,Zimbabwe,Ireland,2022,drawn,1-1,3.0,ODI
+New Zealand in India ODI Series-2022,,India,New Zealand,2022,India,3-0,3.0,ODI
+England in South Africa ODI Series-2022,,South Africa,England,2022,South Africa,2-1,3.0,ODI
+England in Bangladesh ODI Series-2022,,Bangladesh,England,2022,England,2-1,3.0,ODI
+West Indies in South Africa ODI Series-2022,,South Africa,West Indies,2022,drawn,1-1,3.0,ODI
+Australia in India ODI Series-2022,,India,Australia,2022,Austrailia,2-1,3.0,ODI
+Ireland in Bangladesh ODI Series-2022,,Bangladesh,Ireland,2022,Bangladesh,2-0,3.0,ODI
+Netherlands in Zimbabwe ODI Series-2022,,Zimbabwe,Netherlands,2022,Zimbabwe,2-1,3.0,ODI
+Sri Lanka in New Zealand ODI Series-2022,,New Zealand,Sri Lanka,2022,New Zealand,2-0,3.0,ODI
+Netherlands in South Africa ODI Series-2021,,South Africa,Netherlands,2021,South Africa,2-0,3.0,ODI
+in Nepal ODI Series-2023,ACC Men's Premier Cup,Nepal,ACC,2023,Nepal,-,,ODI
+New Zealand in Pakistan ODI Series-2023,,Pakistan,New Zealand,2023,Pakistan,4-1,5.0,ODI
+in England ODI Series-2023,Ireland v Bangladesh ODI Series,England,Bangladesh,2023,Bangladesh,2-0,3.0,ODI
+Afghanistan in Sri Lanka ODI Series-2023,,Sri Lanka,Afghanistan,2023,Sri Lanka,2-1,3.0,ODI
+West Indies in United Arab Emirates ODI Series-2023,,United Arab Emirates,West Indies,2023,West Indies,3-0,3.0,ODI
+in Zimbabwe ODI Series-2023,ICC Cricket World Cup Qualifier,Zimbabwe,ICC,2023,Sri Lanka,-,,ODI
+Afghanistan in Bangladesh ODI Series-2023,,Bangladesh,Afghanistan,2023,Afghanistan,2-1,3.0,ODI
+India in West Indies ODI Series-2023,,West Indies,India,2023,India,2-1,3.0,ODI
+in Sri Lanka ODI Series-2023,Afghanistan v Pakistan ODI Series,Sri Lanka,Pakistan,2023,Pakistan,3-0,3.0,ODI
+New Zealand in England ODI Series-2023,,England,New Zealand,2023,England,3-1,4.0,ODI
+Australia in South Africa ODI Series-2023,,South Africa,Australia,2023,South Africa,3-2,5.0,ODI
+Ireland in England ODI Series-2023,,England,Ireland,2023,England,1-0,3.0,ODI
+New Zealand in Bangladesh ODI Series-2023,,Bangladesh,New Zealand,2023,New Zealand,2-0,3.0,ODI
+Australia in India ODI Series-2023,,India,Australia,2023,India,2-1,3.0,ODI
+in India ODI Series-2023,ICC Cricket World Cup,India,Australia,2023,Australia,-,,ODI
+England in West Indies ODI Series-2023,,West Indies,England,2023,West Indies,2-1,3.0,ODI
+Ireland in Zimbabwe ODI Series-2023,,Zimbabwe,Ireland,2023,Ireland,2-0,3.0,ODI
+India in South Africa ODI Series-2023,,South Africa,India,2023,India,2-1,3.0,ODI
+Bangladesh in New Zealand ODI Series-2023,,New Zealand,Bangladesh,2023,New Zealand,2-1,3.0,ODI
+Zimbabwe in Sri Lanka ODI Series-2023,,Sri Lanka,Zimbabwe,2023,Sri Lanka,2-0,3.0,ODI
+West Indies in Australia ODI Series-2023,,Australia,West Indies,2023,Australia,3-0,3.0,ODI
+Canada in Nepal ODI Series-2023,,Nepal,Canada,2023,Nepal,3-0,3.0,ODI
+Afghanistan in Sri Lanka ODI Series-2023,,Sri Lanka,Afghanistan,2023,Sri Lanka,3-0,3.0,ODI
+in United Arab Emirates ODI Series-2023,Afghanistan v Ireland ODI Series,United Arab Emirates,Afghanistan,2023,Afghanistan,2-0,3.0,ODI
+Sri Lanka in Bangladesh ODI Series-2023,,Bangladesh,Sri Lanka,2023,Bangladesh,2-1,3.0,ODI
+India in Sri Lanka ODI Series-2024,,Sri Lanka,India,2024,Sri Lanka,2-0,3.0,ODI
+in United Arab Emirates ODI Series-2024,Afghanistan v South Africa ODI Series,United Arab Emirates,Afghanistan,2024,Afghanistan,2-1,3.0,ODI
+Australia in England ODI Series-2024,,England,Australia,2024,Australia,3-2,5.0,ODI
+in United Arab Emirates ODI Series-2024,Ireland v South Africa ODI Series,United Arab Emirates,South Africa,2024,South Africa,2-1,3.0,ODI
+West Indies in Sri Lanka ODI Series-2024,,Sri Lanka,West Indies,2024,Sri Lanka,2-1,3.0,ODI
+England in West Indies ODI Series-2024,,West Indies,England,2024,West Indies,2-1,3.0,ODI
+Pakistan in Australia ODI Series-2024,,Australia,Pakistan,2024,Pakistan,2-1,3.0,ODI
+in United Arab Emirates ODI Series-2024,Afghanistan v Bangladesh ODI Series,United Arab Emirates,Afghanistan,2024,Afghanistan,2-1,3.0,ODI
+New Zealand in Sri Lanka ODI Series-2024,,Sri Lanka,New Zealand,2024,Sri Lanka,2-0,3.0,ODI
+Pakistan in Zimbabwe ODI Series-2024,,Zimbabwe,Pakistan,2024,Pakistan,2-1,3.0,ODI
+Bangladesh in West Indies ODI Series-2024,,West Indies,Bangladesh,2024,West Indies,3-0,3.0,ODI
+Afghanistan in Zimbabwe ODI Series-2024,,Zimbabwe,Afghanistan,2024,Afghanistan,2-0,3.0,ODI
+Pakistan in South Africa ODI Series-2024,,South Africa,Pakistan,2024,Pakistan,3-0,3.0,ODI
+Sri Lanka in New Zealand ODI Series-2024,,New Zealand,Sri Lanka,2024,New Zealand,2-1,3.0,ODI
+England in India ODI Series-2024,,India,England,2024,India,3-0,3.0,ODI
+Australia in Sri Lanka ODI Series-2024,,Sri Lanka,Australia,2024,Sri Lanka,2-0,2.0,ODI
+Ireland in Zimbabwe ODI Series-2024,,Zimbabwe,Ireland,2024,Zimbabwe,2-1,3.0,ODI
+in Pakistan/United Arab Emirates ODI Series-2024,ICC Champions Trophy,Pakistan,United Arab Emirates,2024,India,-,,ODI
+Pakistan in New Zealand ODI Series-2024,,New Zealand,Pakistan,2024,New Zealand,3-0,3.0,ODI
+West Indies in Ireland ODI Series-2025,,Ireland,West Indies,2025,drawn,1-1,3.0,ODI
+West Indies in England ODI Series-2025,,England,West Indies,2025,England,3-0,3.0,ODI
+Bangladesh in Sri Lanka ODI Series-2025,,Sri Lanka,Bangladesh,2025,Sri Lanka,2-1,3.0,ODI
+Pakistan in West Indies ODI Series-2025,,West Indies,Pakistan,2025,West Indies,2-1,3.0,ODI
+South Africa in Australia ODI Series-2025,,Australia,South Africa,2025,South Africa,2-1,3.0,ODI
+Sri Lanka in Zimbabwe ODI Series-2025,,Zimbabwe,Sri Lanka,2025,Sri Lanka,2-0,2.0,ODI
+Pakistan in England T20 Series-2020,,England,Pakistan,2020,drawn,1-1,3.0,T20
+Australia in England T20 Series-2020,,England,Australia,2020,England,2-1,3.0,T20
+Malta in Bulgaria T20 Series-2020,,Bulgaria,Malta,2020,Malta,2-0,4.0,T20
+Zimbabwe in Pakistan T20 Series-2020,,Pakistan,Zimbabwe,2020,Pakistan,3-0,3.0,T20
+West Indies in New Zealand T20 Series-2020,,New Zealand,West Indies,2020,New Zealand,2-0,3.0,T20
+England in South Africa T20 Series-2020,,South Africa,England,2020,England,3-0,3.0,T20
+India in Australia T20 Series-2020,,Australia,India,2020,India,2-1,3.0,T20
+Pakistan in New Zealand T20 Series-2020,,New Zealand,Pakistan,2020,New Zealand,2-1,3.0,T20
+South Africa in Pakistan T20 Series-2020,,Pakistan,South Africa,2020,Pakistan,2-1,3.0,T20
+Australia in New Zealand T20 Series-2020,,New Zealand,Australia,2020,New Zealand,3-2,5.0,T20
+Sri Lanka in West Indies T20 Series-2020,,West Indies,Sri Lanka,2020,West Indies,2-1,3.0,T20
+England in India T20 Series-2020,,India,England,2020,India,3-2,5.0,T20
+Afghanistan in Zimbabwe T20 Series-2020,,Afghanistan,Zimbabwe,2020,Afghanistan,3-0,3.0,T20
+Bangladesh in New Zealand T20 Series-2020,,New Zealand,Bangladesh,2020,New Zealand,3-0,3.0,T20
+Pakistan in South Africa T20 Series-2021,,South Africa,Pakistan,2021,Pakistan,3-1,4.0,T20
+Zimbabwe in Pakistan T20 Series-2021,,Zimbabwe,Pakistan,2021,Pakistan,2-1,3.0,T20
+Sri Lanka in England T20 Series-2021,,England,Sri Lanka,2021,England,3-0,3.0,T20
+South Africa in West Indies T20 Series-2021,,West Indies,South Africa,2021,South Africa,3-2,5.0,T20
+Belgium in Malta T20 Series-2021,,Malta,Belgium,2021,Belgium,3-2,5.0,T20
+Australia in West Indies T20 Series-2021,,West Indies,Australia,2021,West Indies,4-1,5.0,T20
+Pakistan in England T20 Series-2021,,England,Pakistan,2021,England,2-1,3.0,T20
+South Africa in Ireland T20 Series-2021,,Ireland,South Africa,2021,South Africa,3-0,3.0,T20
+Austria in Belgium T20 Series-2021,,Belgium,Austria,2021,Belgium,2-1,3.0,T20
+Bangladesh in Zimbabwe T20 Series-2021,,Zimbabwe,Bangladesh,2021,Bangladesh,2-1,3.0,T20
+Sri Lanka in India T20 Series-2021,,Sri Lanka,India,2021,Sri Lanka,2-1,3.0,T20
+Pakistan in West Indies T20 Series-2021,,West Indies,Pakistan,2021,Pakistan,1-0,4.0,T20
+Bangladesh in Australia T20 Series-2021,,Bangladesh,Africa,2021,Bangladesh,4-1,5.0,T20
+Denmark in Sweden T20 Series-2021,,Denmark,Sweden,2021,Denmark,2-1,3.0,T20
+Rwanda in Ghana T20 Series-2021,,Rwanda,Ghana,2021,Ghana,3-2,5.0,T20
+Finland in Sweden T20 Series-2021,,Finland,Sweden,2021,drawn,2-2,4.0,T20
+Ireland in Zimbabwe T20 Series-2021,,Ireland,Zimbabwe,2021,Ireland,3-2,5.0,T20
+Bangladesh in New Zealand T20 Series-2021,,Bangladesh,New Zealand,2021,Bangladesh,3-2,5.0,T20
+Spain in Germany T20 Series-2021,,Spain,Germany,2021,Spain,2-1,3.0,T20
+South Africa in Sri Lanka T20 Series-2021,,Sri Lanka,South Africa,2021,South Africa,3-0,3.0,T20
+Scotland in Zimbabwe T20 Series-2021,,Zimbabwe,Scotland,2021,Zimbabwe,2-1,3.0,T20
+Cyprus in Estonia T20 Series-2021,,Cyprus,Estonia,2021,Cyprus,2-0,2.0,T20
+United Arab Emirates in Ireland T20 Series-2021,,U.A.E.,Ireland,2021,U.A.E.,2-1,3.0,T20
+Nigeria in Sierra Leone T20 Series-2021,,Nigeria,Sierra Leone,2021,Nigeria,5-1,6.0,T20
+Bangladesh in Pakistan T20 Series-2021,,Pakistan,Bangladesh,2021,Pakistan,3-0,3.0,T20
+Pakistan in West Indies T20 Series-2021,,West Indies,Pakistan,2021,Pakistan,3-0,3.0,T20
+England in West Indies T20 Series-2021,,West Indies,England,2021,West Indies,3-2,5.0,T20
+Sri Lanka in Australia T20 Series-2021,,Austrailia,Sri Lanka,2021,Austrailia,4-1,5.0,T20
+West Indies in India T20 Series-2021,,India,West Indies,2021,India,3-0,3.0,T20
+Sri Lanka in India T20 Series-2021,,India,Sri Lanka,2021,India,3-0,3.0,T20
+Bangladesh in Afghanistan T20 Series-2021,,Bangladesh,Afghanistan,2021,drawn,1-1,2.0,T20
+Bangladesh in Pakistan T20 Series-2021,,Pakistan,Bangladesh,2021,Pakistan,3-0,3.0,T20
+Australia in Sri Lanka T20 Series-4-1,,Sri Lanka,Austrailia,4-1,5,,,T20
+Pakistan in New Zealand T20 Series-2023,,New Zealand,Pakistan,2023,drawn,2-2,5.0,T20
+Gibraltar in Portugal T20 Series-2023,,Portugal,Gibraltar,2023,Portugal,3-0,3.0,T20
+United Arab Emirates in New Zealand T20 Series-2023,,New Zealand,United Arab Emirates,2023,New Zealand,2-1,3.0,T20
+West Indies in India T20 Series-2023,,India,West Indies,2023,West Indies,3-2,5.0,T20
+England in New Zealand T20 Series-2023,,England,New Zealand,2023,drawn,2-2,4.0,T20
+Australia in South Africa T20 Series-2023,,South Africa,Australia,2023,Australia,3-0,3.0,T20
+India in Australia T20 Series-2023,,Australia,India,2023,India,4-1,5.0,T20
+New Zealand in Pakistan T20 Series-2023,,New Zealand,Pakistan,2023,New Zealand,4-1,5.0,T20
+South Africa in West Indies T20 Series-2023,,South Africa,West Indies,2023,West Indies,3-0,3.0,T20
+Sri Lanka in Zimbabwe T20 Series-2023,,Sri Lanka,Zimbabwe,2023,Sri Lanka,2-1,3.0,T20
+New Zealand in Sri Lanka T20 Series-2023,,Sri Lanka,New Zealand,2023,New Zealand,2-1,3.0,T20
+Afghanistan in Sri Lanka T20 Series-2023,,Sri Lanka,Afghanistan,2023,Sri Lanka,2-1,3.0,T20
+India in Afghanistan T20 Series-2023,,India,Afghanistan,2023,India,3-0,3.0,T20
+Zimbabwe in Sri Lanka T20 Series-2023,,Sri Lanka,Zimbabwe,2023,Sri Lanka,2-1,3.0,T20
+Bangladesh in New Zealand T20 Series-2023,,Bangladesh,New Zealand,2023,drawn,1-1,3.0,T20
+Sri Lanka in West Indies T20 Series-2023,,Sri Lanka,West Indies,2023,Sri Lanka,2-1,3.0,T20
+South Africa in India T20 Series-2023,,South Africa,India,2023,India,3-1,4.0,T20
+New Zealand in Pakistan T20 Series-2023,,New Zealand,Pakistan,2023,New Zealand,4-1,5.0,T20
+Namibia in Zimbabwe T20 Series-2023,,Zimbabwe,Namibia,2023,Namibia,3-2,5.0,T20
+Australia in West Indies T20 Series-2023,,Australia,West Indies,2023,Australia,2-1,3.0,T20
+South Africa in West Indies T20 Series-2024,,West Indies,South Africa,2024,West Indies,3-0,3.0,T20
+Pakistan in England T20 Series-2024,,England,Pakistan,2024,England,2-0,4.0,T20
+Bangladesh in Zimbabwe T20 Series-2024,,Bangladesh,Zimbabwe,2024,Bangladesh,4-1,5.0,T20
+Ireland in Pakistan T20 Series-2024,,Pakistan,Ireland,2024,Pakistan,2-1,3.0,T20
+Bangladesh in United States of America T20 Series-2024,,U.S.A.,Bangladesh,2024,U.S.A.,2-1,3.0,T20
+South Africa in West Indies T20 Series-2024,,West Indies,South Africa,2024,West Indies,3-0,3.0,T20
+Zimbabwe in India T20 Series-2024,,India,Zimbabwe,2024,India,4-1,5.0,T20
+Sri Lanka in India T20 Series-2024,,India,Sri Lanka,2024,India,3-0,3.0,T20
+Australia in England T20 Series-2024,,Australia,England,2024,drawn,1-1,3.0,T20
+Australia in Scotland T20 Series-2024,,Australia,Scotland,2024,Australia,-3,,T20
+India in Bangladesh T20 Series-2024,,India,Bangladesh,2024,India,3-0,3.0,T20
+Sri Lanka in West Indies T20 Series-2024,,Sri Lanka,West Indies,2024,Sri Lanka,2-1,3.0,T20
+Bangladesh in Pakistan T20 Series-2025,,Bangladesh,Pakistan,2025,Bangladesh,2-1,3.0,T20
+Pakistan in Bangladesh T20 Series-2025,,Pakistan,Bangladesh,2025,Pakistan,3-0,3.0,T20
+United Arab Emirates in Bangladesh T20 Series-2025,,U.A.E.,Bangladesh,2025,U.A.E.,2-1,3.0,T20
+Bangladesh in Sri Lanka T20 Series-2025,,Sri Lanka,Bangladesh,2025,Bangladesh,2-1,3.0,T20
+Saudi Arabia in Qatar T20 Series-2025,,Qatar,Saudi Arabia,2025,Qatar,3-2,5.0,T20
+Ireland in Zimbabwe T20 Series-2024,,Zimbabwe,Ireland,2024,Zimbabwe,1-0,3.0,T20
+New Zealand in Sri Lanka T20 Series-2024,,New Zealand,Sri Lanka,2024,drawn,1-1,2.0,T20
+South Africa in India T20 Series-2024,,South Africa,India,2024,India,3-1,4.0,T20
+Pakistan in New Zealand T20 Series-2024,,New Zealand,Pakistan,2024,New Zealand,4-1,5.0,T20
+Pakistan in Zimbabwe T20 Series-2024,,Pakistan,Zimbabwe,2024,Pakistan,2-1,3.0,T20
+South Africa in Pakistan T20 Series-2024,,Pakistan,South Africa,2024,South Africa,2-0,3.0,T20
+England in West Indies T20 Series-2024,,West Indies,England,2024,England,3-1,5.0,T20
+Australia in Pakistan T20 Series-2024,,Australia,Pakistan,2024,Australia,3-0,3.0,T20
+Namibia in Zimbabwe T20 Series-2025,,Zimbabwe,Namibia,2025,Zimbabwe,2-1,3.0,T20
+New Zealand in Australia T20 Series-2025,,Australia,New Zealand,2025,Australia,2-0,3.0,T20
+Afghanistan in Bangladesh T20 Series-2025,,Bangladesh,Afghanistan,2025,Bangladesh,3-0,3.0,T20

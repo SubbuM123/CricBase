@@ -1,0 +1,26 @@
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5001
+Press CTRL+C to quit
+127.0.0.1 - - [06/Dec/2025 22:47:16] "GET /api/wins-per-format?team1=India&team2=Australia HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 22:47:21] "GET /api/live-api HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 22:47:22] "GET /api/live-api HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 22:47:26] "GET /api/wins-per-format?team1=India&team2=Australia HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:09:50] "GET /api/wins-per-format?team1=India&team2=Australia HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:09:53] "GET /api/live-api HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:09:53] "GET /api/live-api HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:09:57] "GET /api/live-api HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:11:50] "GET /api/live-api HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:11:51] "GET /api/live-api HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:11:51] "GET /api/wins-per-format?team1=India&team2=Australia HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:11:53] "GET /api/live-api HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:11:54] "GET /api/live-api HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:16:50] "GET /api/wins-per-format?team1=India&team2=Australia HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:16:58] "GET /api/live-api HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2025 23:16:59] "GET /api/live-api HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2025 11:02:04] "GET /api/wins-per-format?team1=India&team2=Australia HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2025 11:02:07] "GET /api/live-api HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2025 11:02:08] "GET /api/live-api HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2025 14:49:44] "GET /api/wins-per-format?team1=India&team2=Australia HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2025 14:49:54] "GET /api/live-api HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2025 14:49:55] "GET /api/live-api HTTP/1.1" 200 -
