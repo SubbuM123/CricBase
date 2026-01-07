@@ -7,7 +7,7 @@ def fetch_live_matches():
     This function does not call exit(); it raises exceptions or returns
     a dict with error information so it is safe to call from a Flask view.
     """
-    api_key = "39f55e5e-30bc-4915-a3bf-005d0a33be6e"
+    api_key = ""
     url = "https://api.cricapi.com/v1/currentMatches"
 
     try:
